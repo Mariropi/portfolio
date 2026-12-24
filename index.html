@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mariana Rodrigues | Portfólio</title>
+<style>
+:root {
+  --primary: #18394D;
+  --accent: #087F79;
+  --background: #F5F8FA;
+  --text: #263C49;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 8%;
+  background: white;
+}
+nav a {
+  color: var(--primary);
+  text-decoration: none;
+  margin-left: 16px;
+}
+header {
+  background: linear-gradient(135deg, #102A3B, #24576A);
+  color: white;
+  padding: 85px 8%;
+}
+header h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.2;
+  margin: 12px 0;
+}
+header p { max-width: 680px; }
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 48px 24px;
+}
+h2 { color: var(--primary); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: white;
+  border: 1px solid #E0E8EC;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 5px 20px #18394D08;
+}
+.card h3 { color: var(--primary); }
+.tag {
+  display: inline-block;
+  background: #E2F1EF;
+  color: #086860;
+  border-radius: 20px;
+  padding: 5px 12px;
+  margin: 3px;
+  font-size: 12px;
+}
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  background: var(--primary);
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>MR.</strong>
+  <div>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </div>
+</nav>
+
+<header>
+  <span class="eyebrow">Software Development & HealthTech</span>
+  <h1>Mariana Rodrigues Pius</h1>
+  <p>Transformando problemas reais em soluções tecnológicas.</p>
+  <p>Engenharia de Software, inteligência artificial, automação de processos e análise de dados.</p>
+  <a class="button" href="#projetos">Conheça meus projetos</a>
+</header>
+
+<section id="sobre">
+  <h2>Sobre mim</h2>
+  <p>
+    Sou farmacêutica bioquímica com 19 anos de experiência
+    em análises clínicas, atualmente cursando Engenharia de Software.
+    Possuo experiência em transformação digital, Business Intelligence,
+    desenvolvimento de aplicações e automação de processos.
+  </p>
+  <div>
+    <span class="tag">Python</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">HTML e CSS</span>
+    <span class="tag">Google Apps Script</span>
+    <span class="tag">Power BI</span>
+    <span class="tag">Inteligência Artificial</span>
+    <span class="tag">SQL</span>
+  </div>
+</section>
+
+<section id="projetos">
+  <h2>Projetos selecionados</h2>
+  <div class="grid">
+
+    <article class="card">
+      <span class="tag">Implantado</span>
+      <h3>Controle de Qualidade Laboratorial</h3>
+      <p>Aplicação para registro, acompanhamento e visualização de indicadores de controle de qualidade em microbiologia.</p>
+      <small>Google Apps Script · JavaScript · Google Sheets</small>
+    </article>
+
+    <article class="card">
+      <span class="tag">Em desenvolvimento</span>
+      <h3>Gestão Inteligente de Escalas</h3>
+      <p>Sistema de automatização de escalas de trabalho, considerando disponibilidade, afastamentos e regras operacionais.</p>
+      <small>Python · Apps Script · Regras de negócio</small>
+    </article>
+
+    <article class="card">
+      <span class="tag">Protótipo funcional</span>
+      <h3>CRM Jurídico com IA</h3>
+      <p>Solução para organização de atendimentos, triagem, acompanhamento de clientes e automação de processos administrativos.</p>
+      <small>JavaScript · APIs · Inteligência Artificial</small>
+    </article>
+
+    <article class="card">
+      <span class="tag">Pesquisa acadêmica</span>
+      <h3>HemoVision</h3>
+      <p>Protótipo experimental para classificação de imagens microscópicas como apoio à triagem hematológica.</p>
+      <small>Python · TensorFlow · Deep Learning</small>
+    </article>
+
+    <article class="card">
+      <span class="tag">Experiência profissional</span>
+      <h3>Business Intelligence</h3>
+      <p>Desenvolvimento de dashboards, acompanhamento de indicadores de desempenho e análise de riscos.</p>
+      <small>Power BI · Análise de dados</small>
+    </article>
+
+  </div>
+</section>
+
+<section id="servicos">
+  <h2>Serviços</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Automação de processos</h3>
+      <p>Planilhas inteligentes, formulários e redução de tarefas manuais.</p>
+    </div>
+    <div class="card">
+      <h3>Desenvolvimento Web</h3>
+      <p>Aplicações personalizadas para pequenas empresas.</p>
+    </div>
+    <div class="card">
+      <h3>Dados e Business Intelligence</h3>
+      <p>Dashboards, indicadores e relatórios gerenciais.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Vamos conversar?</h2>
+  <p>Conheça meu trabalho e meus projetos de tecnologia.</p>
+  <a class="button" href="https://github.com/Mariropi" target="_blank" rel="noopener noreferrer">
+    Meu GitHub
+  </a>
+</section>
+
+<footer>
+  © 2026 Mariana Rodrigues Pius
+</footer>
+
+</body>
+</html>
