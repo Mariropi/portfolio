@@ -158,12 +158,18 @@ footer{text-align:center;padding:27px;background:#EDE4F7;color:#58446E;font-size
       <small>JavaScript · APIs · Inteligência Artificial</small>
     </article>
 
-    <article class="card">
-      <span class="tag">Pesquisa acadêmica</span>
-      <h3>HemoVision</h3>
-      <p>Protótipo experimental para classificação de imagens microscópicas como apoio à triagem hematológica.</p>
-      <small>Python · TensorFlow · Deep Learning</small>
-    </article>
+  <article class="card">
+  <span class="tag">Protótipo acadêmico</span>
+  <h3>Inteligência Artificial aplicada à Hematologia</h3>
+  <p>
+    Desenvolvimento de um protótipo experimental
+    baseado em redes neurais convolucionais para
+    classificação de imagens microscópicas como
+    apoio à triagem hematológica.
+  </p>
+
+  <small>Python · TensorFlow · Deep Learning</small>
+</article>
 
     <article class="card">
       <span class="tag">Experiência profissional</span>
@@ -193,19 +199,83 @@ footer{text-align:center;padding:27px;background:#EDE4F7;color:#58446E;font-size
   </div>
 </section>
 <section id="contato">
-  <h2>Vamos conversar?</h2>
 
-  <p>
-    Tem um projeto em mente? Vamos transformar
-    sua ideia em uma solução digital.
-  </p>
+  <div style="
+    background:#F0E7FA;
+    padding:clamp(24px, 5vw, 45px);
+    border-radius:28px;
+    border:1px solid #E4D7F3;
+  ">
 
-  <p>marianarodriguespius@gmail.com</p>
+    <h2 style="color:#7655A6;">
+      Vamos conversar?
+    </h2>
 
-  <a class="button"
-     href="mailto:marianarodriguespius@gmail.com">
-    Entre em contato
-  </a>
+    <p>
+      Tem um projeto em mente? Vamos transformar
+      sua ideia em uma solução digital.
+    </p>
+
+    <p style="overflow-wrap:anywhere;">
+      ✉
+      <a href="mailto:marianarodriguespius@gmail.com"
+         style="color:#7655A6;">
+        marianarodriguespius@gmail.com
+      </a>
+
+      <button type="button"
+        onclick="navigator.clipboard.writeText('marianarodriguespius@gmail.com').then(()=>this.textContent='Copiado!').catch(()=>this.textContent='Copie o endereço')"
+        style="
+          background:white;
+          color:#7655A6;
+          border:1px solid #DCCAF2;
+          border-radius:8px;
+          padding:5px 10px;
+          cursor:pointer;
+          font-family:inherit;
+        ">
+        Copiar
+      </button>
+    </p>
+
+    <details id="opcoes-email">
+
+      <summary class="button"
+               style="cursor:pointer;list-style:none;">
+        Entre em contato ▾
+      </summary>
+
+      <div style="
+        background:white;
+        padding:18px;
+        margin-top:12px;
+        border-radius:16px;
+        max-width:250px;
+        border:1px solid #E4D7F3;
+      ">
+
+        <p>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=marianarodriguespius@gmail.com"
+             target="_blank"
+             rel="noopener noreferrer">
+            Enviar pelo Gmail
+          </a>
+        </p>
+
+        <p>
+          <a href="https://outlook.live.com/mail/0/deeplink/compose?to=marianarodriguespius@gmail.com"
+             target="_blank"
+             rel="noopener noreferrer">
+            Enviar pelo Outlook
+          </a>
+        </p>
+
+      </div>
+
+    </details>
+
+  </div>
+
 </section>
 
 <footer>
