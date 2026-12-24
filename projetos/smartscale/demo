@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Demonstração interativa do SmartScale com equipe fictícia e regras simplificadas.">
+<title>SmartScale | Demonstração interativa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8fc;--ink:#382f4b;--muted:#665d76;--purple:#7654a6;--dark:#5c3e89;--lav:#eee5fa;--line:#e7dfed;--mint:#e3f1e9;--sky:#e5eef9;--warn:#fff1dc;--body:Nunito,'Trebuchet MS',sans-serif;--title:Quicksand,Nunito,'Trebuchet MS',sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--body)}a{color:var(--dark)}a,button,input,select{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a78acb;outline-offset:3px}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}h1,h2,h3{font-family:var(--title);line-height:1.15;margin:0}h1{font-size:clamp(35px,5vw,53px);letter-spacing:-1.7px}h2{font-size:23px;margin-bottom:8px}h3{font-size:17px;margin-bottom:9px}p{margin:0;color:var(--muted)}.wrap{width:min(1240px,100%);margin:auto;padding:0 24px}header{background:#fff;border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:16px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800}.mark{background:#dccaf2;color:#5e418e;padding:8px 11px;border-radius:12px;font-size:18px}.back{font-size:14px;font-weight:800;text-decoration:none}.hero{padding:34px 0 30px;background:linear-gradient(120deg,#f2e9fb,#e8f1f0);border-bottom:1px solid var(--line)}.hero p{margin-top:10px;max-width:700px}.eyebrow{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:800;color:var(--dark);margin-bottom:8px}.hero .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.pill{display:inline-block;background:#fff;border:1px solid #dacde9;color:var(--dark);font-size:12px;font-weight:800;padding:7px 13px;border-radius:24px;white-space:nowrap}main{padding-block:25px 45px!important}.workspace{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start}.panel,.results,.team-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:21px}.panel{position:sticky;top:15px}.sub{font-size:13px;margin-bottom:19px}.field{display:grid;gap:5px;margin-bottom:13px}label{font-weight:800;font-size:13px}input,select{width:100%;min-width:0;padding:10px 12px;border:1px solid #dcd3e6;border-radius:10px;background:#fff;color:var(--ink)}input[type="checkbox"]{width:18px;height:18px;accent-color:var(--purple);flex-shrink:0}.check{display:flex;align-items:flex-start;gap:8px;margin:10px 0;font-size:13px;font-weight:700}.rule-note{font-size:12px;margin:10px 0 16px}.button{padding:11px 17px;border:1px solid transparent;border-radius:12px;background:var(--purple);font-weight:800;color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}.button:hover:not(:disabled){background:var(--dark)}.button.secondary{background:#fff;color:var(--dark);border-color:#d9cbea}.button.secondary:hover:not(:disabled){background:var(--lav)}.button.full{width:100%}.small{font-size:12px;padding:8px 12px}.rule-divider{border:0;border-top:1px solid var(--line);margin:20px 0}.absence-list{display:grid;gap:7px;margin:9px 0 14px}.absence{display:flex;justify-content:space-between;align-items:center;gap:6px;border-radius:9px;padding:8px 9px;background:#f5f0fa;font-size:12px}.remove{background:none;border:0;color:var(--dark);font-weight:800;padding:5px;line-height:1}.right{min-width:0;display:grid;gap:17px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stat{padding:18px 14px;border-radius:16px;border:1px solid var(--line);background:#fff;min-width:0}.stat:nth-child(1){background:var(--lav)}.stat:nth-child(2){background:var(--mint)}.stat:nth-child(3){background:var(--sky)}.stat:nth-child(4){background:var(--warn)}.stat span{display:block;font-size:12px;color:var(--muted);font-weight:800}.stat strong{display:block;font-size:30px;line-height:1.2;font-family:var(--title);margin-top:6px}.result-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;flex-wrap:wrap;margin-bottom:15px}.result-head p{font-size:13px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:12px}.legend span{display:flex;align-items:center;gap:6px}.dot{display:inline-block;width:11px;height:11px;border-radius:4px;background:#e3d5f6}.dot.night{background:#cbdff6}.dot.unfilled{background:#f4cf9a}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th{font-size:12px;color:var(--muted);font-weight:800;text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}td{border-bottom:1px solid #f1edf4;padding:10px 8px}tbody tr:last-child td{border-bottom:0}.shift{display:inline-block;background:var(--lav);color:var(--dark);font-weight:800;font-size:13px;padding:6px 10px;border-radius:8px;white-space:nowrap}.shift.night{background:var(--sky);color:#365a82}.shift.unfilled{background:var(--warn);color:#875a23}.ok{color:#3d6f4e;font-weight:800;font-size:12px}.weekend{background:#fcfafd}.alert{padding:12px 14px;background:var(--mint);color:#355b44;border-radius:12px;font-size:13px;margin-top:14px}.alert.warning{background:var(--warn);color:#785220}.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:15px}.person{border:1px solid var(--line);border-radius:13px;padding:12px;display:grid;gap:9px}.person-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:800}.person-name{display:flex;gap:8px;align-items:center}.avatar{background:var(--lav);color:var(--dark);display:grid;place-items:center;width:30px;height:30px;flex-shrink:0;border-radius:50%;font-size:12px}.bar{height:8px;border-radius:8px;background:#f0eef4;display:flex;overflow:hidden}.bar .day{background:#b7a0dd}.bar .night{background:#a2c6eb}.person small{font-size:12px;color:var(--muted)}.note{font-size:13px;margin-top:15px}.dirty{background:var(--warn);color:#785220;border-radius:10px;font-size:12px;padding:10px;margin:12px 0}.hidden{display:none!important}footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}@media(max-width:850px){.workspace{grid-template-columns:1fr}.panel{position:static}.hero .wrap{align-items:flex-start;flex-direction:column}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}}@media(max-width:520px){.wrap{padding-inline:14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel,.results,.team-card{padding:16px}.team-grid{grid-template-columns:1fr}.result-head{gap:10px}td,th{padding:9px 6px}.field-row{grid-template-columns:1fr}.shift{font-size:12px;padding:5px 7px}}@media print{.panel,header,.result-head button,footer,.hero .pill{display:none!important}.workspace{display:block}.hero{background:white}.wrap{width:100%;padding:0}.results,.team-card{break-inside:avoid}.stats,.right{gap:8px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="index.html"><span class="mark">MRP</span> Soluções Digitais</a><a class="back" href="index.html">← Sobre o SmartScale</a></nav></header>
+<div class="hero"><div class="wrap"><div><div class="eyebrow">SmartScale · Planejamento de equipe</div><h1>Simulador de escalas</h1><p>Configure um período, experimente indisponibilidades e gere uma escala com distribuição de turnos.</p></div><span class="pill">Demonstração · Dados fictícios</span></div></div>
+<main class="wrap">
+<div class="workspace">
+<aside class="panel">
+<h2>Configurações</h2><p class="sub">Personalize os parâmetros da simulação.</p>
+<form id="settings">
+<div class="field-row"><div class="field"><label for="start">Data inicial</label><input type="date" id="start" required min="2020-01-01" max="2099-12-01"></div><div class="field"><label for="days">Período</label><select id="days"><option value="7">7 dias</option><option value="14">14 dias</option><option value="28">28 dias</option></select></div></div>
+<div class="field"><label for="size">Tamanho da equipe</label><select id="size"><option value="3">3 integrantes</option><option value="4">4 integrantes</option><option value="5">5 integrantes</option><option value="6" selected>6 integrantes</option><option value="7">7 integrantes</option><option value="8">8 integrantes</option></select></div>
+<div class="field"><label for="coverage">Cobertura diária</label><select id="coverage"><option value="2">Diurno + noturno</option><option value="1">Somente diurno</option></select></div>
+<label class="check"><input id="rest" type="checkbox" checked> Folga no dia seguinte ao turno noturno</label>
+<p class="rule-note">Sempre limitamos a um turno por pessoa por dia e buscamos balancear o total de turnos.</p>
+<hr class="rule-divider">
+<h3>Indisponibilidades</h3><p class="sub">Simule uma folga solicitada ou ausência.</p>
+<div class="field"><label for="person">Integrante</label><select id="person"></select></div>
+<div class="field"><label for="absenceDate">Data da ausência</label><input type="date" id="absenceDate"></div>
+<button type="button" class="button secondary small full" id="addAbsence">+ Adicionar ausência</button>
+<div id="absenceMessage" role="status" class="note"></div>
+<div id="absenceList" class="absence-list"></div>
+<div id="dirty" class="dirty hidden" role="status">Configurações alteradas. Gere a escala para atualizar os resultados.</div>
+<button class="button full" type="submit">Gerar escala</button>
+</form>
+</aside>
+<div class="right">
+<div class="stats" aria-label="Indicadores da escala" aria-live="polite">
+<div class="stat"><span>Integrantes</span><strong id="totalPeople">0</strong></div>
+<div class="stat"><span>Turnos preenchidos</span><strong id="filled">0</strong></div>
+<div class="stat"><span>Cobertura</span><strong id="percent">0%</strong></div>
+<div class="stat"><span>Turnos em aberto</span><strong id="unfilled">0</strong></div>
+</div>
+<section class="results" aria-labelledby="scheduleTitle">
+<div class="result-head"><div><h2 id="scheduleTitle">Escala gerada</h2><p id="periodLabel"></p></div><button type="button" class="button secondary small" id="export">Exportar CSV</button></div>
+<div class="legend"><span><i class="dot"></i> Diurno</span><span><i class="dot night"></i> Noturno</span><span><i class="dot unfilled"></i> Não preenchido</span></div>
+<div class="table-wrap"><table aria-label="Escala simulada"><thead><tr><th scope="col">Data</th><th scope="col">Dia</th><th scope="col">Diurno</th><th scope="col" id="nightHeader">Noturno</th><th scope="col">Cobertura</th></tr></thead><tbody id="scheduleBody"></tbody></table></div>
+<div id="alert" class="alert" role="status"></div>
+</section>
+<section class="team-card"><h2>Distribuição por integrante</h2><p class="sub">Acompanhe a quantidade de turnos atribuídos a cada pessoa.</p><div id="teamGrid" class="team-grid"></div><p class="note">A simulação usa regras simplificadas e uma heurística de distribuição. Não garante uma solução ótima nem substitui a revisão humana ou as regras legais e operacionais de uma escala real.</p></section>
+</div>
+</div>
+</main>
+<footer><div class="wrap"><span>MRP Soluções Digitais · Mariana Rodrigues Pius</span><span>Protótipo demonstrativo · Sem dados reais ou armazenamento remoto</span></div></footer>
+<script>
+'use strict';
+const NAMES=['Ana','Bruno','Clara','Diego','Elisa','Felipe','Gabriela','Henrique'];
+const DAYS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+function isoDate(date){return String(date.getFullYear()).padStart(4,'0')+'-'+String(date.getMonth()+1).padStart(2,'0')+'-'+String(date.getDate()).padStart(2,'0')}
+function fromISO(value){const [y,m,d]=value.split('-').map(Number);return new Date(y,m-1,d,12)}
+function dateAt(start,offset){const d=fromISO(start);d.setDate(d.getDate()+offset);return isoDate(d)}
+function pretty(date){return date.split('-').reverse().join('/')}
+function generate({start,days,size,coverage,rest,absences}){
+  const people=NAMES.slice(0,size).map(name=>({name,day:0,night:0,total:0,last:-2,lastNight:-2}));
+  const unavailable=new Set(absences.map(a=>a.date+'|'+a.name));
+  const rows=[];
+  for(let i=0;i<days;i++){
+    const date=dateAt(start,i), assigned=new Set();
+    const row={date,weekday:DAYS[fromISO(date).getDay()],day:null,night:null};
+    const eligible=()=>people.filter(p=>!assigned.has(p.name)&&!unavailable.has(date+'|'+p.name)&&(!rest||p.lastNight!==i-1));
+    // Allocate the night first, then day, both using workload as the primary criterion.
+    for(const shift of coverage===2?['night','day']:['day']){
+      const options=eligible().sort((a,b)=>a.total-b.total||a[shift]-b[shift]||a.last-b.last||a.name.localeCompare(b.name,'pt-BR'));
+      const p=options[0];
+      if(!p)continue;
+      row[shift]=p.name;assigned.add(p.name);p[shift]++;p.total++;p.last=i;if(shift==='night')p.lastNight=i;
+    }
+    rows.push(row);
+  }
+  const filled=rows.reduce((n,r)=>n+Number(!!r.day)+Number(coverage===2&&!!r.night),0);
+  return {rows,people,filled,required:days*coverage,coverage,start,days,rest};
+}
+// Browser interface (no network calls or personal data).
+const $=id=>document.getElementById(id);
+let absences=[],current=null,dirty=false;
+function config(){return {start:$('start').value,days:Number($('days').value),size:Number($('size').value),coverage:Number($('coverage').value),rest:$('rest').checked,absences:absences.slice()}}
+function setDirty(value){dirty=value;$('dirty').classList.toggle('hidden',!value);$('export').disabled=value||!current}
+function syncControls(){
+  const c=config(),last=dateAt(c.start,c.days-1);
+  const old=$('person').value;
+  $('person').replaceChildren(...NAMES.slice(0,c.size).map(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;return o}));
+  if(NAMES.slice(0,c.size).includes(old))$('person').value=old;
+  $('absenceDate').min=c.start;$('absenceDate').max=last;
+  if(!$('absenceDate').value||$('absenceDate').value<c.start||$('absenceDate').value>last)$('absenceDate').value=c.start;
+  const before=absences.length;
+  absences=absences.filter(a=>a.date>=c.start&&a.date<=last&&NAMES.slice(0,c.size).includes(a.name));
+  $('absenceMessage').textContent=before!==absences.length?'Ausências fora dos novos limites foram removidas.':'';
+  renderAbsences();
+}
+function renderAbsences(){
+  $('absenceList').replaceChildren();
+  for(const a of absences){
+    const item=document.createElement('div');item.className='absence';
+    const label=document.createElement('span');label.textContent=a.name+' · '+pretty(a.date);
+    const remove=document.createElement('button');remove.type='button';remove.className='remove';remove.textContent='Remover';remove.setAttribute('aria-label','Remover ausência de '+a.name+' em '+pretty(a.date));
+    remove.addEventListener('click',()=>{absences=absences.filter(x=>x!==a);renderAbsences();setDirty(true)});
+    item.append(label,remove);$('absenceList').append(item);
+  }
+}
+function make(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
+function draw(result){
+  const missing=result.required-result.filled;
+  $('totalPeople').textContent=result.people.length;$('filled').textContent=result.filled+' / '+result.required;
+  $('percent').textContent=Math.round(result.filled/result.required*100)+'%';$('unfilled').textContent=missing;
+  $('periodLabel').textContent=pretty(result.start)+' a '+pretty(dateAt(result.start,result.days-1));
+  $('nightHeader').classList.toggle('hidden',result.coverage===1);
+  $('scheduleBody').replaceChildren();
+  for(const row of result.rows){
+    const tr=document.createElement('tr');if(['sábado','domingo'].includes(row.weekday))tr.className='weekend';
+    tr.append(make('td',pretty(row.date)),make('td',row.weekday));
+    for(const shift of result.coverage===2?['day','night']:['day']){
+      const td=document.createElement('td');td.append(make('span',row[shift]||'Em aberto','shift '+(!row[shift]?'unfilled':shift==='night'?'night':'day')));tr.append(td);
+    }
+    const full=Boolean(row.day)&&(result.coverage===1||Boolean(row.night));tr.append(make('td',full?'Completa':'Revisar',full?'ok':''));$('scheduleBody').append(tr);
+  }
+  $('alert').className='alert'+(missing?' warning':'');
+  $('alert').textContent=missing?missing+' turno(s) sem cobertura com as regras e disponibilidades selecionadas. Revise a equipe ou as ausências.':'Todos os turnos foram preenchidos nesta simulação, respeitando as regras configuradas.';
+  $('teamGrid').replaceChildren();
+  const max=Math.max(1,...result.people.map(p=>p.total));
+  for(const p of result.people){
+    const card=make('div','','person'),head=make('div','','person-head'),name=make('div','','person-name');
+    name.append(make('span',p.name[0],'avatar'),make('span',p.name));head.append(name,make('span',p.total+' turno(s)'));
+    const bar=make('div','','bar');bar.setAttribute('aria-hidden','true');
+    for(const shift of ['day','night']){const b=make('span','',shift);b.style.width=(p[shift]/max*100)+'%';bar.append(b)}
+    card.append(head,bar,make('small',p.day+' diurno(s) · '+p.night+' noturno(s)'));$('teamGrid').append(card);
+  }
+}
+function run(){current=generate(config());draw(current);setDirty(false)}
+function downloadCSV(){
+  if(!current||dirty)return;
+  const cols=current.coverage===2?['Data','Dia','Diurno','Noturno','Cobertura']:['Data','Dia','Diurno','Cobertura'];
+  const lines=current.rows.map(r=>{const full=!!r.day&&(current.coverage===1||!!r.night);return [pretty(r.date),r.weekday,r.day||'Em aberto',...(current.coverage===2?[r.night||'Em aberto']:[]),full?'Completa':'Revisar']});
+  const data='\uFEFF'+[cols,...lines].map(row=>row.map(value=>'"'+String(value).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  const url=URL.createObjectURL(new Blob([data],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='SmartScale_demo_'+current.start+'.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('start').value=isoDate(new Date());syncControls();
+for(const id of ['start','days','size','coverage','rest'])$(id).addEventListener('change',()=>{if($('start').checkValidity())syncControls();setDirty(true)});
+$('addAbsence').addEventListener('click',()=>{
+  const c=config(),date=$('absenceDate').value,name=$('person').value;
+  if(!$('start').checkValidity()||!date||date<c.start||date>dateAt(c.start,c.days-1)||!NAMES.slice(0,c.size).includes(name)){$('absenceMessage').textContent='Escolha uma data válida dentro do período.';return}
+  if(absences.some(a=>a.date===date&&a.name===name)){$('absenceMessage').textContent='Essa ausência já foi cadastrada.';return}
+  absences.push({date,name});absences.sort((a,b)=>a.date.localeCompare(b.date)||a.name.localeCompare(b.name));$('absenceMessage').textContent='Ausência adicionada.';renderAbsences();setDirty(true);
+});
+$('settings').addEventListener('submit',e=>{e.preventDefault();if($('start').checkValidity())run()});
+$('export').addEventListener('click',downloadCSV);
+run();
+</script>
+</body>
+</html>
