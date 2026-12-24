@@ -1,0 +1,52 @@
+SmartScale — Gestão Inteligente de Escalas
+MRP Soluções Digitais | Mariana Rodrigues Pius
+
+Status: projeto em desenvolvimento, com protótipo demonstrativo.
+Visão geral
+SmartScale é um projeto de engenharia de software voltado à automação do planejamento de escalas de trabalho. A proposta é facilitar a distribuição de jornadas, considerando critérios de disponibilidade, afastamentos, descanso e cobertura dos turnos.
+
+O objetivo é reduzir o esforço de planejamento manual, apoiar a identificação de conflitos e tornar a distribuição de trabalho mais transparente.
+Acesso ao projeto
+- Apresentação do SmartScale
+- Demonstração interativa
+- Portfólio MRP Soluções Digitais
+Funcionalidades da demonstração
+- Configuração de períodos de 7, 14 ou 28 dias.
+- Equipe fictícia de 3 a 8 integrantes.
+- Geração de turnos diurnos e noturnos.
+- Registro de indisponibilidades.
+- Limite de um turno por integrante por dia.
+- Opção de descanso no dia seguinte ao turno noturno.
+- Distribuição de turnos por critérios de carga de trabalho.
+- Indicadores de cobertura e sinalização de turnos não preenchidos.
+- Exportação da escala em CSV.
+- Interface responsiva.
+Tecnologias
+A demonstração pública utiliza HTML, CSS e JavaScript e é hospedada no GitHub Pages. O processamento ocorre localmente no navegador, sem necessidade de servidor ou banco de dados.
+
+O projeto mais amplo explora também Python, Google Apps Script e Google Sheets. Essas tecnologias não são dependências desta demonstração pública.
+Estrutura
+Arquivo	Finalidade
+index.html	Apresentação do projeto
+demo.html	Simulador interativo
+README.md	Documentação do projeto
+Regras e algoritmo
+A geração utiliza uma heurística que seleciona integrantes elegíveis de acordo com as disponibilidades e a restrição de descanso escolhida. Entre os elegíveis, prioriza a menor carga total de turnos, seguida da quantidade de turnos daquele tipo e da última alocação.
+
+Quando não há integrante elegível, o turno é sinalizado como em aberto. A heurística não garante uma solução globalmente ótima.
+Testes
+A lógica de geração foi testada em 72 combinações de tamanho de equipe, duração, tipo de cobertura e regra de descanso. Também foram verificados cenários de indisponibilidade total no primeiro dia e mudança de ano.
+
+A validação funcional no navegador e a aceitação final da demonstração devem ser verificadas separadamente.
+Segurança e privacidade
+A demonstração utiliza somente nomes fictícios e regras genéricas. Não contém credenciais, dados institucionais, escalas reais ou informações confidenciais. Os parâmetros da simulação não são armazenados remotamente.
+Próximos passos
+- Validar a interface em computadores e celulares.
+- Ampliar os cenários de testes de regras de negócio.
+- Avaliar mecanismos de persistência, controle de acesso e auditoria para uma eventual versão operacional.
+Limitações
+Esta é uma demonstração de portfólio, não uma solução homologada para uso operacional. A utilização de escalas reais exigiria validação das regras aplicáveis, segurança e revisão humana. Os benefícios descritos são objetivos do projeto, não métricas de desempenho comprovadas.
+Autoria
+Mariana Rodrigues Pius — MRP Soluções Digitais.
+
+Contato: marianarodriguespius@gmail.com
