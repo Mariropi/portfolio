@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartScale | MRP Soluções Digitais</title>
+<meta name="description" content="SmartScale: projeto de automação e gestão de escalas de trabalho, em desenvolvimento por Mariana Rodrigues Pius.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#382f4b;--muted:#665d76;--purple:#7654a6;--dark:#5c3e89;--lav:#f1e8fa;--line:#e9e0f0;--mint:#e3f0e8;--sky:#e8f0fa;--bg:#fcfaff;--body:Nunito,'Trebuchet MS',sans-serif;--title:Quicksand,Nunito,'Trebuchet MS',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:400 16px/1.65 var(--body);color:var(--ink);background:var(--bg)}a{color:inherit}a:focus-visible{outline:3px solid var(--purple);outline-offset:4px}h1,h2,h3{font-family:var(--title);line-height:1.18;margin-top:0}h1{font-size:clamp(43px,7vw,76px);letter-spacing:-2px;margin:12px 0 19px}h2{font-size:clamp(27px,4vw,39px);letter-spacing:-.7px;margin-bottom:18px}h3{font-size:20px;margin:0 0 9px}p{margin:0 0 13px;color:var(--muted)}.wrap{max-width:1140px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:20px 0;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800}.mark{background:#dccaf2;color:#5e418e;padding:9px 12px;border-radius:13px;font-size:20px;font-weight:800}.back{font-weight:800;text-decoration:none;color:var(--dark);font-size:14px}
+.hero{background:linear-gradient(120deg,#f5edfc,#eee6f8 58%,#e3f0ed);border-block:1px solid var(--line)}.hero-inner{display:grid;grid-template-columns:1fr 1.08fr;gap:42px;align-items:center;padding-block:64px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--dark)}.lead{font-size:19px;max-width:560px}.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid transparent;padding:13px 22px;border-radius:30px;background:var(--purple);color:#fff;font-weight:800;font-size:14px}.button:hover{background:var(--dark)}.button.secondary{background:#fff;color:var(--dark);border-color:#d7c5ec}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.status{font-size:12px;font-weight:800;color:#694b2f;background:#fff1dc;border-radius:999px;padding:7px 13px;display:inline-block;margin-bottom:14px}
+.preview{background:white;border:1px solid #dcd0ee;border-radius:25px;padding:20px;box-shadow:0 18px 55px #6c4a9c17;min-width:0}.preview-top{display:flex;justify-content:space-between;align-items:center;gap:9px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:17px}.preview-top strong{font-size:17px}.preview small{color:var(--muted);font-size:12px}.preview-top span{background:var(--lav);border-radius:30px;padding:4px 10px;font-size:11px;font-weight:800;color:var(--dark)}.table-wrap{overflow-x:auto}.schedule{width:100%;border-collapse:separate;border-spacing:5px 7px;font-size:12px;white-space:nowrap}.schedule th{text-align:center;color:var(--muted);font-weight:800}.schedule th:first-child,.schedule tbody th{text-align:left}.schedule td{text-align:center;background:#f6f4f9;border-radius:7px;padding:9px 5px;font-weight:800}.schedule td.day{background:#e6dcf6;color:#60418b}.schedule td.night{background:#dceaf9;color:#355a86}.schedule td.off{background:#e4f0e8;color:#3b684e}.legend{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 10px;font-size:12px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:5px}.dot{width:11px;height:11px;display:inline-block;border-radius:4px}.dot.day{background:#d9c4f2}.dot.night{background:#c4dbf5}.dot.off{background:#c6e3cf}.preview-note{border-top:1px solid var(--line);padding-top:12px;margin:0;font-size:12px;color:var(--muted)}
+section.content{padding:64px 0}.section-intro{max-width:750px;font-size:17px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px}.card p{margin-bottom:0}.icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--lav);color:var(--dark);font-size:22px;font-weight:800;margin-bottom:16px}.icon.mint{background:var(--mint);color:#3b684e}.icon.sky{background:var(--sky);color:#355a86}.tinted{background:#f5f0fa;border-block:1px solid var(--line)}.process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}.step{background:#fff;border:1px solid var(--line);padding:22px 19px;border-radius:18px}.step strong{display:block;font-family:var(--title);font-size:19px;margin-bottom:8px}.step p{font-size:14px;margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{background:var(--lav);padding:6px 13px;border-radius:30px;color:var(--dark);font-size:13px;font-weight:800}.clean-list{padding-left:20px;color:var(--muted);margin:12px 0 0}.clean-list li{margin-bottom:10px}.demo{padding:32px;border-radius:24px;border:1px solid #e0d3ef;background:linear-gradient(125deg,#f5edfb,#eaf3ee);display:flex;justify-content:space-between;align-items:center;gap:24px}.demo h2{margin-bottom:12px}.demo p{max-width:650px;margin-bottom:0}.demo-state{flex-shrink:0;border-radius:30px;padding:12px 18px;background:white;color:var(--dark);font-weight:800;font-size:14px;border:1px solid #ded1eb}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:14px}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}footer a{text-decoration:none;color:var(--dark);font-weight:800}
+@media(max-width:850px){.hero-inner,.split{grid-template-columns:1fr}.hero-inner{gap:28px;padding-block:44px}.grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.demo{align-items:flex-start;flex-direction:column}}@media(max-width:520px){.wrap{padding-inline:17px}.grid,.process{grid-template-columns:1fr}section.content{padding:42px 0}.preview{padding:12px}.schedule{border-spacing:3px 6px}.schedule td{padding:8px 4px}.demo{padding:22px}.card{padding:22px}.brand{font-size:14px}.back{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Navegação principal">
+<a class="brand" href="../../index.html"><span class="mark">MRP</span> Soluções Digitais</a>
+<a class="back" href="../../index.html">← Voltar ao portfólio</a>
+</nav>
+</header>
+<main>
+<div class="hero">
+<div class="wrap hero-inner">
+<div>
+<span class="status">Em desenvolvimento</span>
+<div class="eyebrow">Automação de processos · Engenharia de Software</div>
+<h1>SmartScale</h1>
+<p class="lead">Organização inteligente de escalas de trabalho, considerando disponibilidade, restrições e distribuição de jornadas.</p>
+<p>Uma proposta para reduzir a complexidade do planejamento manual e tornar a gestão de equipes mais organizada e transparente.</p>
+<div class="actions"><a class="button" href="#solucao">Conheça a solução</a><a class="button secondary" href="#demonstracao">Demonstração</a></div>
+</div>
+<div class="preview">
+<div class="preview-top"><strong>Planejamento semanal</strong><span>Exemplo fictício</span></div>
+<div class="table-wrap">
+<table class="schedule" aria-label="Exemplo ilustrativo de escala semanal">
+<thead><tr><th scope="col">Equipe</th><th scope="col">Seg</th><th scope="col">Ter</th><th scope="col">Qua</th><th scope="col">Qui</th><th scope="col">Sex</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pessoa A</th><td class="day">D</td><td class="off">F</td><td class="night">N</td><td class="off">F</td><td class="day">D</td></tr>
+<tr><th scope="row">Pessoa B</th><td class="night">N</td><td class="off">F</td><td class="day">D</td><td class="day">D</td><td class="off">F</td></tr>
+<tr><th scope="row">Pessoa C</th><td class="off">F</td><td class="day">D</td><td class="off">F</td><td class="night">N</td><td class="off">F</td></tr>
+<tr><th scope="row">Pessoa D</th><td class="off">F</td><td class="night">N</td><td class="off">F</td><td class="off">F</td><td class="night">N</td></tr>
+</tbody>
+</table>
+</div>
+<div class="legend"><span><i class="dot day"></i> D · Diurno</span><span><i class="dot night"></i> N · Noturno</span><span><i class="dot off"></i> F · Folga</span></div>
+<p class="preview-note">Representação conceitual da organização visual. Não corresponde a uma escala real nem a resultados do algoritmo.</p>
+</div>
+</div>
+</div>
+
+<section class="content" id="problema">
+<div class="wrap">
+<h2>O desafio</h2>
+<p class="section-intro">Montar escalas de equipes exige conciliar diferentes jornadas, afastamentos, períodos de descanso e necessidades de cobertura. Quando esse processo é realizado manualmente, mudanças podem exigir revisões de todo o planejamento.</p>
+<div class="grid">
+<article class="card"><div class="icon" aria-hidden="true">◷</div><h3>Planejamento complexo</h3><p>Múltiplas restrições e disponibilidades precisam ser consideradas ao mesmo tempo.</p></article>
+<article class="card"><div class="icon mint" aria-hidden="true">≋</div><h3>Distribuição de trabalho</h3><p>Acompanhar a carga de cada integrante para apoiar uma distribuição mais equilibrada.</p></article>
+<article class="card"><div class="icon sky" aria-hidden="true">↻</div><h3>Atualizações frequentes</h3><p>Reorganizar o planejamento diante de alterações, afastamentos e novas necessidades.</p></article>
+</div>
+</div>
+</section>
+
+<section class="content tinted" id="solucao">
+<div class="wrap">
+<h2>A solução proposta</h2>
+<p class="section-intro">SmartScale busca centralizar o cadastro, as regras e o planejamento de escalas em um processo automatizado, com possibilidade de revisão humana antes da utilização.</p>
+<div class="grid">
+<article class="card"><h3>Cadastro de equipe</h3><p>Organização de integrantes, tipos de turno e informações de disponibilidade.</p></article>
+<article class="card"><h3>Gestão de restrições</h3><p>Consideração de afastamentos, incompatibilidades e parâmetros de descanso configuráveis.</p></article>
+<article class="card"><h3>Geração de escalas</h3><p>Aplicação de regras de elegibilidade e critérios de distribuição de jornadas.</p></article>
+<article class="card"><h3>Validação de conflitos</h3><p>Identificação de sobreposições e situações que precisam de revisão.</p></article>
+<article class="card"><h3>Histórico de jornadas</h3><p>Consulta às atribuições anteriores como referência para o próximo planejamento.</p></article>
+<article class="card"><h3>Interface responsiva</h3><p>Visualização organizada para acesso em computadores e dispositivos móveis.</p></article>
+</div>
+</div>
+</section>
+
+<section class="content">
+<div class="wrap">
+<h2>Como o processo foi concebido</h2>
+<div class="process">
+<article class="step"><strong>Cadastro</strong><p>Registrar equipe, período e disponibilidades.</p></article>
+<article class="step"><strong>Regras</strong><p>Determinar as restrições e os critérios de alocação.</p></article>
+<article class="step"><strong>Processamento</strong><p>Selecionar integrantes elegíveis e distribuir turnos.</p></article>
+<article class="step"><strong>Revisão</strong><p>Verificar inconsistências e ajustar a escala quando necessário.</p></article>
+</div>
+</div>
+</section>
+
+<section class="content tinted">
+<div class="wrap split">
+<div><h2>Engenharia aplicada</h2><p>O desenvolvimento envolve modelagem de dados, lógica de programação, regras de negócio e validação de cenários. O projeto explora implementações em Python e Google Apps Script.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Google Apps Script</span><span class="tag">JavaScript</span><span class="tag">Google Sheets</span><span class="tag">HTML e CSS</span><span class="tag">Regras de negócio</span></div></div>
+<div class="card"><h3>Benefícios esperados</h3><ul class="clean-list"><li>Reduzir o esforço de planejamento manual.</li><li>Facilitar a identificação de conflitos.</li><li>Apoiar a distribuição transparente de jornadas.</li><li>Manter informações organizadas para revisão.</li></ul><p style="margin-top:15px;font-size:13px">Benefícios previstos, ainda sem métricas de desempenho consolidadas.</p></div>
+</div>
+</section>
+
+<section class="content" id="demonstracao">
+<div class="wrap">
+<div class="demo">
+<div><h2>Demonstração interativa</h2><p>A versão demonstrativa apresentará uma equipe fictícia e regras simplificadas para ilustrar o funcionamento do planejamento. Nenhum dado institucional, pessoal ou operacional será utilizado.</p></div>
+<span class="demo-state">Em preparação</span>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 MRP Soluções Digitais · Mariana Rodrigues Pius</span><a href="mailto:marianarodriguespius@gmail.com">Contato</a><a href="../../index.html">Voltar ao portfólio</a></div></footer>
+</body>
+</html>
